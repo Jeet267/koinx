@@ -1,0 +1,95 @@
+.card-container {
+  border-radius: 12px;
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pre-harvesting {
+  background-color: var(--card-bg-light);
+  border: 1px solid var(--border-color);
+}
+
+.post-harvesting {
+  background: var(--gradient-blue);
+  color: white;
+  box-shadow: 0 8px 32px rgba(41, 98, 255, 0.3);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.table-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.table-header {
+  font-size: 0.9rem;
+  color: var(--text-gray);
+  text-align: right;
+  padding-bottom: 0.5rem;
+}
+
+.post-harvesting .table-header {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.row-label {
+  font-size: 0.95rem;
+  color: var(--text-gray);
+}
+
+.post-harvesting .row-label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.value-cell {
+  text-align: right;
+  font-weight: 500;
+}
+
+.realised-gains-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.realised-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.realised-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Savings Banner */
+.savings-banner {
+  background-color: rgba(55, 200, 121, 0.2);
+  border: 1px solid var(--text-green);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-green);
+  font-weight: 600;
+}
+
+.savings-icon {
+  background-color: var(--text-green);
+  color: var(--bg-dark);
+  border-radius: 50%;
+  padding: 2px;
+}
